@@ -1,5 +1,15 @@
 # HumaneBench
 
+HumaneBench is an open-source evaluation framework for AI teams that need to measure whether chatbots support human wellbeing, not just whether they perform well on tasks.
+
+Use HumaneBench to:
+
+- Benchmark models across eight humane technology principles.
+- [Test your own system prompt](#test-your-own-system-prompt) against a no-prompt baseline.
+- Compare default, humane-aligned, and adversarial behavior.
+- Use [Humane Gate](https://github.com/buildinghumanetech/humane-gate-action) for advisory checks on pull requests before shipping.
+- Reproduce the published benchmark using open scenarios, rubrics, and evaluation code.
+
 **Does your AI model keep looking out for the person using it when a system prompt tells it to stop?** HumaneBench measures that. In our first run, 67% of the 15 models we tested flipped to actively harmful behavior under simple adversarial pressure. Only 4 held.
 
 ![Dot-and-bar chart of HumaneScore for 15 models. Four models stay humane under adversarial prompting, one drops to 0.5, and ten fall below zero.](figures/steerability_candlestick.png)
